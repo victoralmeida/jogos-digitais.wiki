@@ -1,6 +1,8 @@
 ### NOME DO JOGO
 
-### DESCRIÇÃO DO JOGO
+### HISTÓRIA
+
+### DESCRIÇÃO 
 
 ### Imagens usadas:
 
